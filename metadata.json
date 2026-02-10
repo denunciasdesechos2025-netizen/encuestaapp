@@ -1,0 +1,5 @@
+{
+  "name": "Encuesta Ciudadana San Salvador Este",
+  "description": "Simulador de encuesta automatizada vía WhatsApp para evaluar el servicio de atención ciudadana de la Alcaldía de San Salvador Este.",
+  "requestFramePermissions": []
+}
